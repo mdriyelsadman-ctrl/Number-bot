@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: number bot
+    runtime: python
+    region: singapore
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        value: 8669406142:AAGmLBZ2ykxXx7syn2gA1lHrEge_82EpPSA
+      - key: TELEGRAM_USER_ID
+        value: "7408337086"
+      - key: ADMIN_USERNAME
+        value: @Riyal_H
+      - key: DATABASE_PATH
+        value: dark_sit.db
