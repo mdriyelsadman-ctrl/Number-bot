@@ -12,7 +12,7 @@ import threading # Used for basic locking simulation
 # --- ⚙️ CONFIGURATION SECTION (START) ---
 # All configurations are mandatory for the bot to run correctly.
 API_TOKEN = '8669406142:AAGmLBZ2ykxXx7syn2gA1lHrEge_82EpPSA'
-ADMIN_IDS = [5659752731]
+ADMIN_IDS = [7408337086]
 REQUIRED_CHANNELS = [-1003471394528]
 OTP_MONITOR_GROUPS = [-5304944474]
 DATA_FOLDER = 'data'
